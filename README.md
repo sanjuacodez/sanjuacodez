@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:1a1a2e,100:16213e&text=Sanjay%20Shankar&fontSize=55&fontColor=fff&animation=twinkling&desc=Co-Founder%20%40%20visibility.so%20%E2%80%A2%20Program%20Manager%20%40%20Acodez%20%E2%80%A2%20Manager%20%40%20Acowebs&descSize=16&descAlignY=70" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:0f4c81,100:57308d&text=Sanjay%20Shankar&fontSize=55&fontColor=fff&animation=twinkling&desc=Co-Founder%20%40%20visibility.so%20%E2%80%A2%20Program%20Manager%20%40%20Acodez%20%E2%80%A2%20Manager%20%40%20Acowebs&descSize=16&descAlignY=70" />
 </div>
 
 <br/>
@@ -101,6 +101,6 @@ mindmap
 
   <br/><br/>
 
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1a1a2e,100:16213e&height=120&section=footer&animation=twinkling" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f4c81,100:57308d&height=120&section=footer&animation=twinkling" />
 
 </div>
