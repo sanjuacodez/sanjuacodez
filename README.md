@@ -1,11 +1,11 @@
 <div align="center" style="background-color: #000000; border-radius: 0; padding: 0;">
-  <img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:0f4c81,100:57308d&text=Sanjay%20Shankar&fontSize=55&fontColor=fff&animation=twinkling&desc=Co-Founder%20%40%20visibility.so%20%E2%80%A2%20Program%20Manager%20%40%20Acodez%20%E2%80%A2%20Manager%20%40%20Acowebs&descSize=16&descAlignY=70" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:00fc31,100:3c91ff&text=Sanjay%20Shankar&fontSize=55&fontColor=000&animation=twinkling&desc=Co-Founder%20%40%20visibility.so%20%E2%80%A2%20Program%20Manager%20%40%20Acodez%20%E2%80%A2%20Manager%20%40%20Acowebs&descSize=16&descAlignY=70" />
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Inter&weight=600&size=22&duration=4000&pause=1000&color=0F4C81&center=true&vCenter=true&width=600&lines=Building+the+operating+system+for+hybrid+human+%2B+AI+SEO+teams;Not+a+tool+you+use+%E2%80%94+a+team+you+build" />
+  <img src="https://readme-typing-svg.herokuapp.com/?font=Inter&weight=600&size=18&duration=4000&pause=1000&color=0F4C81&center=true&vCenter=true&width=600&lines=Building+the+operating+system+for+hybrid+human+%2B+AI+SEO+teams;Not+a+tool+you+use+%E2%80%94+a+team+you+build" />
 </div>
 
 <br/>
