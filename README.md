@@ -1,4 +1,4 @@
-<div align="center">
+<div align="center" style="background:#000">
   <img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:0f4c81,100:57308d&text=Sanjay%20Shankar&fontSize=55&fontColor=fff&animation=twinkling&desc=Co-Founder%20%40%20visibility.so%20%E2%80%A2%20Program%20Manager%20%40%20Acodez%20%E2%80%A2%20Manager%20%40%20Acowebs&descSize=16&descAlignY=70" />
 </div>
 
@@ -78,11 +78,6 @@ mindmap
   <a href="https://git.io/streak-stats">
     <img src="https://streak-stats.demolab.com?user=sanjuacodez&theme=github-dark-blue&hide_border=true" />
   </a>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sanjuacodez&show_icons=true&theme=github_dark&hide_border=true&bg_color=0d1117&count_private=true&include_all_commits=true&rank_icon=github" width="400" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sanjuacodez&layout=compact&theme=github_dark&hide_border=true&bg_color=0d1117" width="343" />
 </p>
 
 <br/>
