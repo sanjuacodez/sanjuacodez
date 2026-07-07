@@ -1,4 +1,4 @@
-<div align="center" style="background:#000">
+<div align="center" style="background-color: #000000; border-radius: 0; padding: 0;">
   <img src="https://capsule-render.vercel.app/api?type=venom&height=250&color=0:0f4c81,100:57308d&text=Sanjay%20Shankar&fontSize=55&fontColor=fff&animation=twinkling&desc=Co-Founder%20%40%20visibility.so%20%E2%80%A2%20Program%20Manager%20%40%20Acodez%20%E2%80%A2%20Manager%20%40%20Acowebs&descSize=16&descAlignY=70" />
 </div>
 
@@ -75,14 +75,18 @@ mindmap
 ### 📊 GitHub Stats
 
 <p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://streak-stats.demolab.com?user=sanjuacodez&theme=github-dark-blue&hide_border=true" />
-  </a>
+  <img src="https://git-hub-stats-card-generator.vercel.app/api/svg?username=sanjuacodez" width="400" />
+  <img src="https://git-hub-stats-card-generator.vercel.app/api/svg?username=sanjuacodez&type=languages" width="343" />
+</p>
+
+<p align="center">
+  <img src="https://git-hub-stats-card-generator.vercel.app/api/svg?username=sanjuacodez&type=contributions" width="400" />
+  <img src="https://git-hub-stats-card-generator.vercel.app/api/svg?username=sanjuacodez&type=top-repos" width="343" />
 </p>
 
 <br/>
 
-<div align="center">
+<div align="center" style="background-color: #000000; padding: 0;">
 
   <samp>
     <sub>✍️ Writing about Agentic SEO at</sub>
